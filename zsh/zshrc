@@ -77,7 +77,7 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 
 # Aliases
 alias ls='ls --color'
-alias q='pi -p --model us.anthropic.claude-sonnet-4-6'
+alias q='pi -p'
 
 # GCS browser (uses television + gcs-browse channel)
 # Usage: gcs [-p PROJECT] [gs://path]
